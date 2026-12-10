@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OutboxSaga.Api/OutboxSaga.Api.csproj" />
+    <Project Path="src/OutboxSaga.Core/OutboxSaga.Core.csproj" />
+    <Project Path="src/OutboxSaga.Infrastructure/OutboxSaga.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OutboxSaga.Core.Tests/OutboxSaga.Core.Tests.csproj" />
+    <Project Path="tests/OutboxSaga.Integration.Tests/OutboxSaga.Integration.Tests.csproj" />
+  </Folder>
+</Solution>
